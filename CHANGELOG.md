@@ -1,5 +1,15 @@
 # Changelog
 
+### v4.3.3 (2026-12-11)
+
+**Other changes**:
+
+- docs: remove the port 81 docker mapping from the readme (● [12b9066](https://github.com/zerocluster/ollama/commit/12b9066); 👬 zdm)
+
+- docs: update docs (● [c77eeb8](https://github.com/zerocluster/ollama/commit/c77eeb8); 👬 zdm)
+
+Compare with the previous release: [v4.3.2...v4.3.3](https://github.com/zerocluster/ollama/compare/v4.3.2...v4.3.3)
+
 ### v4.3.2 (2026-12-11)
 
 **Other changes**:
