@@ -1,5 +1,17 @@
 # Changelog
 
+### v4.3.5 (2026-12-12)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename app services to environments (● [707554f](https://github.com/zerocluster/ollama/commit/707554f); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [c7ba761](https://github.com/zerocluster/ollama/commit/c7ba761); 👬 zdm)
+
+Compare with the previous release: [v4.3.4...v4.3.5](https://github.com/zerocluster/ollama/compare/v4.3.4...v4.3.5)
+
 ### v4.3.4 (2026-12-11)
 
 **Other changes**:
