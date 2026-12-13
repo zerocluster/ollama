@@ -1,5 +1,17 @@
 # Changelog
 
+### v4.3.6 (2026-12-13)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: add app required components (● [c2f9ce0](https://github.com/zerocluster/ollama/commit/c2f9ce0); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [57e7305](https://github.com/zerocluster/ollama/commit/57e7305); 👬 zdm)
+
+Compare with the previous release: [v4.3.5...v4.3.6](https://github.com/zerocluster/ollama/compare/v4.3.5...v4.3.6)
+
 ### v4.3.5 (2026-12-12)
 
 **Code refactoring**:
