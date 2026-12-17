@@ -1,5 +1,15 @@
 # Changelog
 
+### v4.3.11 (2026-12-17)
+
+**Other changes**:
+
+- build(deps): add cluster optional dependency (● [dd08a17](https://github.com/zerocluster/ollama/commit/dd08a17); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [0e7eeb7](https://github.com/zerocluster/ollama/commit/0e7eeb7); 👬 zdm)
+
+Compare with the previous release: [v4.3.10...v4.3.11](https://github.com/zerocluster/ollama/compare/v4.3.10...v4.3.11)
+
 ### v4.3.10 (2026-12-16)
 
 **Other changes**:
