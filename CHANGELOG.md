@@ -1,5 +1,17 @@
 # Changelog
 
+### v4.3.13 (2026-12-19)
+
+**Bug fixes**:
+
+- \[PATCH] fix: rename environments to configurations (● [de6637f](https://github.com/zerocluster/ollama/commit/de6637f); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [54060a3](https://github.com/zerocluster/ollama/commit/54060a3), [7af2e97](https://github.com/zerocluster/ollama/commit/7af2e97); 👬 zdm)
+
+Compare with the previous release: [v4.3.12...v4.3.13](https://github.com/zerocluster/ollama/compare/v4.3.12...v4.3.13)
+
 ### v4.3.12 (2026-12-18)
 
 **Other changes**:
