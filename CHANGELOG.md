@@ -1,5 +1,13 @@
 # Changelog
 
+### v4.3.14 (2026-12-20)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [5bc3a68](https://github.com/zerocluster/ollama/commit/5bc3a68), [53dfc95](https://github.com/zerocluster/ollama/commit/53dfc95); 👬 zdm)
+
+Compare with the previous release: [v4.3.13...v4.3.14](https://github.com/zerocluster/ollama/compare/v4.3.13...v4.3.14)
+
 ### v4.3.13 (2026-12-19)
 
 **Bug fixes**:
