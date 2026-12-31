@@ -1,5 +1,13 @@
 # Changelog
 
+### v4.3.18 (2026-12-31)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [38bacf1](https://github.com/zerocluster/ollama/commit/38bacf1); 👬 zdm)
+
+Compare with the previous release: [v4.3.17...v4.3.18](https://github.com/zerocluster/ollama/compare/v4.3.17...v4.3.18)
+
 ### v4.3.17 (2026-12-31)
 
 **Other changes**:
